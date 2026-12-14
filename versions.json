@@ -144,6 +144,12 @@
       "sha256": "0js8a1abl5mi1j0l9wiasis8srm1a7wjrd3scwb8xpq3i0amvz8r",
       "attr": "nodejs_22"
     },
+    "22.24": {
+      "version": "22.24",
+      "rev": "554ea16957d0fa399d3fc82350586e896c8011eb",
+      "sha256": "0h08r35xdpybf85yg2gp52livxingsb368bjsb9g2qqajkky3gjb",
+      "attr": "nodejs_22"
+    },
     "23.9": {
       "version": "23.9",
       "rev": "573c650e8a14b2faa0041645ab18aed7e60f0c9a",
@@ -268,6 +274,18 @@
       "version": "26.3",
       "rev": "302d9e77f10a189ad64227c5a0e474e4ff5fb9eb",
       "sha256": "03y4gzn98ls2yrafq9hycx1j2zsbydc1cx6wqmrfyjz828njrg5f",
+      "attr": "nodejs_26"
+    },
+    "26.14": {
+      "version": "26.14",
+      "rev": "b86413abc6d2b7c87ded7e478e858e11c807acbe",
+      "sha256": "17rr6fqbr676bxk2yxvgvankk26xbnppgsgsj75j96x4qknbbjg7",
+      "attr": "nodejs_26"
+    },
+    "26.15": {
+      "version": "26.15",
+      "rev": "2a6ffbfd32c83d640083c121fb6108a2a109af68",
+      "sha256": "1bm5i9i64r54whnbzir2ya69pvjj6b26mb75vz0n61rhfy8bsidx",
       "attr": "nodejs_26"
     }
   }
